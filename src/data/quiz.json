@@ -1,0 +1,62 @@
+[
+    {
+      "question": "Which HTML element is used to define the largest heading?",
+      "options": ["<h6>", "<head>", "<h1>", "<heading>"],
+      "answer": "<h1>"
+    },
+    {
+      "question": "Which HTML tag is used to create a hyperlink?",
+      "options": ["<a>", "<link>", "<href>", "<url>"],
+      "answer": "<a>"
+    },
+    {
+      "question": "What does the alt attribute in <img> do?",
+      "options": ["Specifies the image size", "Provides alternative text", "Sets background color", "Adds a caption"],
+      "answer": "Provides alternative text"
+    },
+    {
+        "question": "Which CSS property controls the text size?",
+        "options": ["font-weight"," font-size","text-size","text-style"],
+        "answer": "font-size"
+    },
+    {
+        "question": "What does position: absolute; do?",
+        "options": ["Positions element relative to its parent", "Keeps element fixed on screen", "Positions element relative to browser window","Positions element randomly"],
+        "answer": "Positions element relative to its parent"
+    },
+    {
+        "question": "Which keyword is used to declare a constant in JavaScript?",
+        "options": ["let", "const", "var", "static"],
+        "answer": "const"
+    },
+    {
+        "question": "In React, what hook is used for side effects like fetching data?",
+        "options": ["useState", "useReducer", "useContext", "useEffect"],
+        "answer": "useEffect"
+    },
+    {
+        "question": "What is the purpose of KEY in React lists",
+        "options": ["To style the list", "To identify list items uniquely", "To pass props", "To order items"],
+        "answer": "To identify list items uniquely"
+    },
+    {
+        "question": "Which of the following is NOT a valid CSS unit?",
+        "options": ["em", "px", "percent", "rem"],
+        "answer": "percent"
+    },
+    {
+        "question": "Which of these is true about React components?",
+        "options": ["They cannot accept props", "They can return multiple root elements", "They are always class-based", "They must return a single parent element"],
+        "answer": "They must return a single parent element"
+    },
+    {
+        "question": "What is the default value of an uninitialized variable in JavaScript?",
+        "options": ["null", "undefined", "false", "0"],
+        "answer": "undefined"
+    },
+    {
+        "question": "What does document.querySelector() return?",
+        "options": ["The first matching element", "All elements with a class name", "An array of IDs", "A NodeList of elements"],
+        "answer": "The first matching element"
+    }
+]
